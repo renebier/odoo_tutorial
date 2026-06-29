@@ -7,6 +7,7 @@
             <form string="Description">
                 <sheet>
                     <h1> <field name="name"/></h1>
+                    <field name="tag_ids" widget="many2many_tags"/>
                     <div>
                     <label for="property_type_id" string="Property Type"/>
                     <field name="property_type_id" string="Property Type"/>
