@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+
+<odoo>
+<record id="estate_property_search" model="ir.ui.view">
+<field name="name">estate.property.search</field>
+<field name="model">estate.property</field>
+<field name="arch" type="xml">
+<search>
+    <field name="name" string="Title"/>
+    <field name="postcode" string="Postcode"/>
+    <field name="living_area" string="Living Area (sqm)"/>
+    <field name="facades" string="Facades"/>
+    <field name="expected_price" string="Expected Price"/>
+    <field name="bedrooms" string="Bedrooms"/>
+    <filter name = "available" string = "Available" domain="[('state', 'in', ('new', 'offer received'))]"/>
+    <filter string="Group by Postcode" name="postcode" context="{'group_by':'postcode'}"/>
+</search>       
+</field>
+</record>
+</odoo>

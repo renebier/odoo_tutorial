@@ -1,0 +1,50 @@
+<?xml version="1.0"?>
+<odoo>
+<record id="estate_property_view_form" model="ir.ui.view">
+        <field name="name">estate.property.form</field>
+        <field name="model">estate.property</field>
+        <field name="arch" type="xml">
+            <form string="Description">
+                <sheet>
+                    <h1> <field name="name"/></h1>
+                    <div>
+                    <label for="property_type_id" string="Property Type"/>
+                    <field name="property_type_id" string="Property Type"/>
+                    <label for="postcode"/>
+                    <field name="postcode"/>
+                    <label for="date_availability" string="Available From"/>
+                    <field name="date_availability" string="Available From"/>
+                    </div>
+                    <div>
+                    <label for="expected_price"/>
+                    <field name="expected_price"/>
+                    <label for="selling_price"/>
+                    <field name="selling_price"/>
+                    </div>
+                    <notebook width="100%">
+                    <page string="Description">
+                    <group>
+                        <field name="description"/>
+                        <field name="bedrooms"/>
+                        <field name="living_area"/>
+                        <field name="facades"/>
+                        <field name="garage" widget="checkbox"/>
+                        <field name="garden" widget="checkbox"/>
+                        <field name="garden_area"/>
+                        <field name="garden_orientation"/>
+                        
+                        </group>
+                    </page>
+                    <page string="Other Info">
+                        <group>
+                        <field name="salesman_id" string="Salesman"/>
+                        <field name="buyer_id" string="Buyer"/>
+                        </group>
+                    </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+</odoo>
