@@ -19,6 +19,8 @@
                     <div>
                     <label for="expected_price"/>
                     <field name="expected_price"/>
+                    <label for="maximum_price"/>
+                    <field name="maximum_price"/>
                     <label for="selling_price"/>
                     <field name="selling_price"/>
                     </div>
@@ -33,6 +35,7 @@
                         <field name="garden" widget="checkbox"/>
                         <field name="garden_area"/>
                         <field name="garden_orientation"/>
+                        <field name="total_area"/>
                         
                         </group>
                     </page>
