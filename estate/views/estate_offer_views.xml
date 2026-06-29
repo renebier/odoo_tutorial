@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<odoo>
+
+<record id="estate_property_view_offer_tree" model="ir.ui.view">
+    <field name="name">estate.property.offer.tree</field>
+    <field name="model">estate.property.offer</field>
+    <field name="arch" type="xml">
+        <tree string="Property Offers">
+            <field name="price" string="Price"/>
+            <field name="status" string="Status"/>
+            <field name="partner_id" string="Partner"/>
+        </tree>
+
+    </field>
+</record>
+
+<record id="estate_property_view_offer_form" model="ir.ui.view">
+    <field name="name">estate.property.offer.form</field>
+    <field name="model">estate.property.offer</field>
+    <field name="arch" type="xml">
+        <form string="Property Offers">
+            <h1><field name="price" string="Price"/></h1>
+            <h1><field name="status" string="Status"/></h1>
+            <h1><field name="partner_id" string="Partner"/></h1>
+        </form>
+    </field>
+</record>
+</odoo>

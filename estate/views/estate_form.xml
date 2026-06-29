@@ -42,6 +42,9 @@
                         <field name="buyer_id" string="Buyer"/>
                         </group>
                     </page>
+                    <page string="Offers">
+                        <field name="offer_ids" mode="tree,form"/>
+                    </page>
                     </notebook>
                 </sheet>
             </form>
